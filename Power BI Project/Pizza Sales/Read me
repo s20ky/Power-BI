@@ -1,0 +1,93 @@
+🍕 Pizza Sales Analysis – Power BI Dashboard
+
+📌 Project Overview
+
+This project analyzes pizza sales data to uncover trends, customer behavior, and performance metrics. Using Power BI, I built an interactive dashboard that provides actionable insights into revenue, orders, and product-level performance.
+
+The report enables business stakeholders to track sales KPIs, customer demand patterns, and category-wise performance for better decision-making.
+
+🎯 Objectives
+
+Analyze total revenue, orders, and pizzas sold.
+
+Measure average order value (AOV) and customer spending behavior.
+
+Identify best-selling and least-selling pizza categories, sizes, and types.
+
+Track daily, weekly, and monthly sales trends.
+
+Enable interactive filtering by date, category, and product type.
+
+📂 Dataset
+
+The dataset contains transaction-level pizza order data with:
+
+Order ID – Unique identifier for each order.
+
+Pizza Name & Category – Type (Classic, Supreme, Veggie, etc.) and subcategory.
+
+Pizza Size – Small, Medium, Large, Extra Large.
+
+Quantity Sold – Number of pizzas per order.
+
+Price – Unit price of each pizza.
+
+Order Date/Time – For trend and time-series analysis.
+
+📊 Key Dashboards & Insights
+
+📈 Sales Overview Dashboard
+
+Total Revenue, Total Orders, Total Pizzas Sold.
+
+KPI cards for quick business snapshot.
+
+🍕 Product Performance Dashboard
+
+Top 5 best-selling pizzas by revenue & quantity.
+
+Bottom 5 least-selling pizzas.
+
+Insights into pizza size contribution to sales.
+
+📅 Time-Series Analysis
+
+Daily & Monthly Revenue trends.
+
+Seasonal patterns in sales.
+
+Peak ordering hours.
+
+📦 Category & Segment Analysis
+
+Revenue breakdown by pizza category (Classic, Supreme, Veggie, Chicken).
+
+Insights into customer preferences by category and size.
+
+🛠 Tools & Technologies
+
+Power BI Desktop – Dashboard creation & visualization.
+
+Power Query – Data cleaning & transformation.
+
+DAX (Data Analysis Expressions) – Measures & calculated columns.
+
+Excel/CSV Dataset – Source of raw sales data.
+
+🚀 How to Use
+
+Download the .pbix file from this repository.
+
+Open it in Power BI Desktop.
+
+Use filters and slicers to interact with the dashboards.
+
+📌 Outcomes & Business Value
+
+Identified best-performing pizzas and underperforming items.
+
+Revealed customer ordering patterns by time and category.
+
+Helped optimize menu planning and inventory management.
+
+Created a comprehensive sales monitoring dashboard for decision-makers.
